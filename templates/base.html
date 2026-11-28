@@ -11,7 +11,9 @@
 <meta name="author" content="{{ site.org }}">
 <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-<link rel="icon" href="{{ site.favicon }}">
+<link rel="icon" href="{{ site.root }}{{ site.favicon }}" sizes="48x48">
+<link rel="icon" href="{{ site.root }}icon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="{{ site.root }}apple-touch-icon.png">
 
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ site.name }}">

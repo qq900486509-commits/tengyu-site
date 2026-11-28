@@ -42,12 +42,10 @@ SITE = {
     "line": "https://lin.ee/U1ZY9dh",
     "address": "台北市松山區南京東路四段75號4樓之一",
     "year": datetime.date.today().year,
-    "favicon": (
-        "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'"
-        "%3E%3Crect width='200' height='200' fill='%230F2540'/%3E%3Ctext x='100' y='138' "
-        "font-family='sans-serif' font-weight='900' font-size='120' fill='%23C49E54' "
-        "text-anchor='middle'%3E%E9%A8%B0%3C/text%3E%3C/svg%3E"
-    ),
+    # 圖示一律用真實檔案網址，不能用 data: URI——Google 只會抓得到的網址，
+    # 抓不到就不會在搜尋結果旁顯示網站圖示。檔案在 static/，建置時複製到根目錄。
+    "favicon": "favicon.ico",
+    "logo": "logo.png",
     "nav": [
         {"label": "服務項目", "href": "services/",   "section": "services"},
         {"label": "產業經驗", "href": "industries/", "section": "industries"},
@@ -251,6 +249,12 @@ def org_schema():
         "alternateName": ["騰域整合行銷", "TENGYU Marketing", "騰域"],
         "url": SITE["url"],
         "email": SITE["email"],
+        "logo": {
+            "@type": "ImageObject",
+            "url": SITE["url"] + SITE["logo"],
+            "width": 512,
+            "height": 512,
+        },
         "image": SITE["url"] + "og-image.jpg",
         "priceRange": "NT$15,000 - NT$35,000",
         "address": {
@@ -350,7 +354,11 @@ def make_jsonld(page):
             "name": SITE["name"], "inLanguage": "zh-TW", "publisher": {"@id": ORG_ID},
         })
     else:
-        graph.append({"@type": "Organization", "@id": ORG_ID, "name": SITE["org"], "url": SITE["url"]})
+        graph.append({
+            "@type": "Organization", "@id": ORG_ID, "name": SITE["org"], "url": SITE["url"],
+            "logo": {"@type": "ImageObject", "url": SITE["url"] + SITE["logo"],
+                     "width": 512, "height": 512},
+        })
 
     if page.get("crumbs"):
         graph.append(breadcrumb_schema(page["crumbs"]))
