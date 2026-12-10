@@ -1,7 +1,7 @@
 ---
 url: "services/google-ads/"
 section: services
-title: "Google 廣告代操｜關鍵字廣告與 PMAX 投放｜騰域整合行銷"
+title: "Google 廣告代操｜關鍵字廣告與 PMAX 投放｜騰域"
 description: "Google 廣告代操服務：關鍵字廣告、多媒體聯播網與 PMAX 成效最大化廣告。從搜尋意圖出發規劃架構，把預算花在真正有需求的人身上。每月固定費用。"
 keywords: "Google 廣告代操,關鍵字廣告,Google Ads 代操,PMAX,成效最大化廣告,搜尋廣告投放"
 h1: "Google 廣告代操"

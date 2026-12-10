@@ -2,7 +2,7 @@
 url: "industries/ecommerce/"
 section: industries
 title: "電商廣告代操｜ROAS 優化與再行銷分層｜騰域整合行銷"
-description: "電商廣告代操服務：檔期操作、再行銷分層、會員成本控管。實績包含服飾電商再行銷 ROAS 18.94、白色情人節檔期 ROAS 16.89。先算損益兩平點，再決定廣告怎麼投。"
+description: "電商廣告代操：檔期操作、再行銷分層、會員成本控管。實績服飾電商再行銷 ROAS 18.94、白色情人節檔期 ROAS 16.89。先算損益兩平，再決定怎麼投。"
 keywords: "電商廣告代操,電商廣告投放,ROAS 優化,再行銷廣告,購物廣告,電商行銷公司"
 h1: "電商廣告代操"
 eyebrow: "ECOMMERCE · 電商・零售"

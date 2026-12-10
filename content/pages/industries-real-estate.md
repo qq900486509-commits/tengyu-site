@@ -2,7 +2,7 @@
 url: "industries/real-estate/"
 section: industries
 title: "房地產廣告代操｜建案名單成本 NT$85 實績｜騰域整合行銷"
-description: "房地產與建案廣告代操：名單成本與品質並重的在地投放策略。實績每位 Meta 潛在顧客成本 NT$85，業界均價 NT$250-300。觸及 10,140 人的建案操作拆解。"
+description: "房地產與建案廣告代操，名單成本與品質並重。實績每位 Meta 潛在顧客成本 NT$85，業界均價 NT$250-300，附觸及 10,140 人的建案操作拆解。"
 keywords: "房地產廣告代操,建案廣告投放,房地產行銷,建案名單,預售屋廣告,房仲廣告"
 h1: "房地產・建案廣告代操"
 eyebrow: "REAL ESTATE · 房地產・建案"

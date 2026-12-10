@@ -1,8 +1,8 @@
 ---
 url: "services/meta-ads/"
 section: services
-title: "Meta 廣告代操｜Facebook 與 Instagram 廣告投放｜騰域"
-description: "Meta 廣告代操服務：受眾規劃、素材輪替測試、預算配置與成效優化。每月固定費用不抽廣告費趴數，最高再行銷 ROAS 18.94。服務電商、房地產、醫療、直銷等產業。"
+title: "Meta 廣告代操｜Facebook、IG 廣告投放｜騰域"
+description: "Meta 廣告代操：受眾規劃、素材輪替測試、預算配置與成效優化。每月固定費用不抽廣告費趴數，最高再行銷 ROAS 18.94，服務電商、房地產、醫療等產業。"
 keywords: "Meta 廣告代操,臉書廣告代操,FB 廣告投放,Instagram 廣告,Facebook 廣告代操,IG 廣告投放"
 h1: "Meta 廣告代操"
 eyebrow: "META ADS · 廣告代操"
