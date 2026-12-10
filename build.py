@@ -478,6 +478,8 @@ def main():
 
     all_urls = []
 
+    # sitemap 的 lastmod 一律用「內容真正異動的日期」（modified_date：git 紀錄／發布日），
+    # 不用建置日期。用建置日期等於每次重建都宣稱整站更新，Google 會因此不信任這個欄位。
     def record(url, priority="0.7", changefreq="monthly", lastmod=None):
         all_urls.append({"loc": SITE["url"] + url, "priority": priority,
                          "changefreq": changefreq,
@@ -580,8 +582,12 @@ def main():
         write(pg["url"], render(pg, content, pg.get("template")))
         # noindex 的頁面（例如感謝頁）不列入 sitemap，否則等於請 Google 來收錄
         if not pg.get("noindex"):
+            pg_mod = modified_date(pg)
+            # 首頁會列出最新文章，新文章上線時首頁內容也跟著變
+            if pg["url"] == "" and posts:
+                pg_mod = max(filter(None, [pg_mod, posts[0]["date"]]))
             record(pg["url"], "1.0" if pg["url"] == "" else "0.8",
-                   "weekly" if pg["url"] == "" else "monthly")
+                   "weekly" if pg["url"] == "" else "monthly", pg_mod)
 
     # ---- 產出：案例 ----
     for c in cases:
@@ -590,7 +596,7 @@ def main():
         body = c["_body"].replace("{{root}}", SITE["root"])
         content = wrap_tables(md2html(body))
         write(c["url"], render(c, content))
-        record(c["url"], "0.8")
+        record(c["url"], "0.8", lastmod=modified_date(c))
 
     # ---- 產出：文章 ----
     for p in posts:
@@ -601,7 +607,7 @@ def main():
         p["read_min"] = read_minutes(body)
         p["word_count"] = len(re.sub(r"\s+", "", body))
         write(p["url"], render(p, content))
-        record(p["url"], "0.7", "yearly", p["date"])
+        record(p["url"], "0.7", "yearly", modified_date(p))
 
     # ---- 產出：文章列表 + 分頁 ----
     def post_card(p):
@@ -633,7 +639,9 @@ def main():
                     pg["crumbs"].append({"label": "行銷文章", "href": "blog/"})
                 pg["crumbs"].append({"label": f'{meta["crumb"]}（第 {n} 頁）', "href": url})
             write(url, render(pg, ""))
-            record(url, "0.6", "weekly")
+            # 列表頁的內容就是它列出的文章，取其中最新的異動日
+            list_mod = max(filter(None, (modified_date(i) for i in chunk)), default=None)
+            record(url, "0.6", "weekly", list_mod)
 
     build_list(posts, "blog/", {
         "title": "行銷文章｜廣告投放、產業觀點與 AI 導入｜騰域整合行銷",
@@ -665,7 +673,8 @@ def main():
         "entries": case_items, "page_num": 1, "pages_total": 1, "pager_base": "cases/",
     }
     write("cases/", render(pg, ""))
-    record("cases/", "0.9", "monthly")
+    record("cases/", "0.9", "monthly",
+           max(filter(None, (modified_date(c) for c in cases)), default=None))
 
     # ---- robots.txt ----
     (DIST / "robots.txt").write_text(

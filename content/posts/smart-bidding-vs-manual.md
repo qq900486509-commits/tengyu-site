@@ -128,3 +128,5 @@ Google 的出價策略名稱很多，但本質只有兩類：**你決定出價**
 4. 目標值用**過去 30 天實際成本**當起點，不要一開始就設理想值
 5. 決定切就**給它三週**，中途切回來會陷入永遠學習的循環
 6. 智慧出價只接手出價，**關鍵字、素材、落地頁還是你的責任**
+
+出價以外的部分，可以從[品質分數]({{root}}blog/quality-score-explained/)和[帳戶結構]({{root}}blog/google-ads-complete-guide/)著手。如果評估後發現自己沒有時間顧帳戶，[代操費用怎麼算]({{root}}blog/google-ads-cost-diy-vs-agency/)這篇有實際比較，也可以參考我們的 [Google 廣告代操]({{root}}services/google-ads/)做法。

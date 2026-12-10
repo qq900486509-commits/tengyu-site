@@ -14,6 +14,9 @@ related:
   - cases/apparel-remarketing
   - services/creative
   - industries/ecommerce
+  - meta-audience-broad-vs-detailed
+  - ads-not-working-checklist
+  - report-metrics-that-matter
 faq_title: "關於 Meta 廣告，你可能想問"
 faq:
   - q: "廣告帳號和粉專需要交給你們嗎？"

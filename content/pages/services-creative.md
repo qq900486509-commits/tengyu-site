@@ -14,6 +14,9 @@ related:
   - services/meta-ads
   - cases/perfume-kol
   - cases/villa-booking
+  - creative-ab-testing
+  - creative-inhouse-vs-outsource
+  - ads-not-working-checklist
 faq_title: "關於素材，你可能想問"
 faq:
   - q: "我自己有設計師，可以只做投放嗎？"

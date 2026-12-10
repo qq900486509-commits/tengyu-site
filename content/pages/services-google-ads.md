@@ -14,6 +14,9 @@ related:
   - services/meta-ads
   - industries/real-estate
   - pricing
+  - google-ads-complete-guide
+  - google-ads-cost-diy-vs-agency
+  - smart-bidding-vs-manual
 faq_title: "關於 Google 廣告，你可能想問"
 faq:
   - q: "Google 廣告和 Meta 廣告該選哪一個？"

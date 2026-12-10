@@ -14,6 +14,9 @@ related:
   - services/creative
   - about
   - pricing
+  - ai-first-step
+  - ai-adoption-failures
+  - notion-knowledge-base
 faq_title: "關於 AI 導入，你可能想問"
 faq:
   - q: "我們公司規模不大，適合導入 AI 嗎？"
