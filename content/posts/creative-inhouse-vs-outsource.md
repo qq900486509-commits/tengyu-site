@@ -11,6 +11,7 @@ related:
   - creative-ab-testing
   - services/creative
   - cases/villa-booking
+  - ai-ad-creative
 ---
 
 ## 先確認素材值多少
