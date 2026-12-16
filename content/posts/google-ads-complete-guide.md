@@ -11,6 +11,7 @@ related:
   - keyword-match-types
   - negative-keywords
   - services/google-ads
+  - local-store-google-ads
 ---
 
 ## 開始之前：先確認你適合投關鍵字廣告

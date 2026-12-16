@@ -12,6 +12,7 @@ related:
   - quality-score-explained
   - report-metrics-that-matter
   - meta-pixel-conversions-api
+  - local-store-google-ads
 ---
 
 ## 先搞清楚各種策略在做什麼

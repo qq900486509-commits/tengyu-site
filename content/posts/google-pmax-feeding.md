@@ -12,6 +12,7 @@ related:
   - keyword-match-types
   - report-metrics-that-matter
   - meta-pixel-conversions-api
+  - local-store-google-ads
 ---
 
 ## PMAX 是什麼
